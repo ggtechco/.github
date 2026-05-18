@@ -4,7 +4,7 @@
 
 **Independent Software Development & Digital Solutions Company**
 
-Istanbul, Turkiye | Founded 2023
+Istanbul, Turkiye | Founded 2024
 
 [![Website](https://img.shields.io/badge/Website-ggtech.co-0A0A0A?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.ggtech.co)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ggtech--co-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/ggtech-co/)
